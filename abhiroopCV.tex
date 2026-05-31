@@ -99,18 +99,14 @@
 \end{tabular*}
 
 %-----------Skills-----------------
-\vspace{5pt}
 \section{Skills Summary}
 \resumeSubHeadingListStart{}
 \resumeSubItem{Languages:}{~~~~~~~~~~~~~~~~~~~~~JavaScript, TypeScript, Java, Python, C++, HTML, CSS}
 \resumeSubItem{Frameworks/Libraries:}{~~~~React, Express, SuiteScript, UIF, TensorFlow, OpenCV, Scikit-learn}
 \resumeSubItem{Platforms:}{~~~~~~~~~~~~~~~~~~~~~~NetSuite, Google Cloud, Google Colab}
 \resumeSubHeadingListEnd{}
-
-\vspace{-5pt}
-
 %-----------Experience-----------------
-\vspace{5pt}
+\vspace{-5pt}
 \section{Experience}
 \resumeSubHeadingListStart{}
 
@@ -145,9 +141,7 @@
 {\href{https://www.oracle.com/in/index.html}{Oracle India Private Limited}}{Remote}
 \resumeItemListStart{}
 \resumeItem{}{Developed ERP features for the Transaction Line Distribution SuiteApp, currently deployed across approx. 500 customer accounts serving 600,000+ users.}
-\resumeItem{}{Earned a Pre-Placement Offer (PPO) for strong performance.}
 \resumeItemListEnd{}
-
 
 \resumeSubheading{Full Stack Web \& Mobile App Software Intern}{Apr 2021 {-} May 2021}
 {\href{https://www.systemonsilicon.com/}{SystemOnSilicon}}{Remote}
@@ -155,10 +149,9 @@
 \resumeItem{}{Designed the ITX Global website and the SystemOnSilicon website using Bootstrap, HTML and CSS}
 \resumeItemListEnd{}
 \resumeSubHeadingListEnd{}
-\vspace{-5pt}
 
 %-----------EDUCATION-----------------
-\vspace{5pt}
+\vspace{-5pt}
 \section{Education}
 \resumeSubHeadingListStart{}
 \resumeSubheading{Indian Institute of Engineering Science and Technology, Shibpur}{Howrah, India}
@@ -168,10 +161,9 @@
 \resumeSubheading{Kendriya Vidyalaya Koliwada}{Mumbai, India}
 {10 CGPA AISSE, 2017; 96.2\% AISSCE, 2019}{March 2007 {-} June 2019}
 \resumeSubHeadingListEnd{}
-\vspace{-5pt}
 
 %-----------PUBLICATION-----------------
-\vspace{5pt}
+\vspace{-5pt}
 \section{Publications}
 \resumeSubHeadingListStart{}
 \resumeSubheading{\href{https://link.springer.com/chapter/10.1007/978-981-99-3734-9_25}{Detection of Cipher Types Using Machine Learning Techniques}}{IIEST Shibpur}
@@ -180,20 +172,33 @@
 \resumeItem{}{Achieved 96.72\% classification accuracy across Caesar, Affine, Vigenère, Substitution, and Rail-Fence ciphers using multi-shot prompting on the OPT Transformer model.}
 \resumeItemListEnd{}
 \resumeSubHeadingListEnd{}
-\vspace{-5pt}
 %-----------PROJECTS-----------------
-\vspace{5pt}
 \section{Projects}
 \resumeSubHeadingListStart{}
 
-\projectSubheading{\href{https://github.com/Abhiroop25902/bnb-marathon-frontend}{PCOD Nourish - AI Nutrition \& Meal Logging Platform}}{Nov 2025}
+\projectSubheading{\href{https://food-tracker-25902.web.app/}{Mindful Bites: AI Mental Health \& Nutrition Tracker}}{Apr 2026}
 \resumeItemListStart{}
-\resumeItem{}{Built an AI-driven PCOD nutrition platform using React, Firebase Auth, Firebase Cloud Storage, FireStore DB, and Genkit (Gemini 2.5 Flash).}
-\resumeItem{}{Implemented onboarding flows, photo-based meal logging, and an AI recommendation dashboard with scheduled backend automation.}
-\resumeItem{}{Won 3rd place at Google Build and Blog Hyderabad hackathon for this end-to-end solution.}
+\resumeItem{}{Developed a responsive user interface using React 19, TypeScript, and Tailwind v4 integrated with Firebase Authentication and Firebase Storage to enable secure, direct client-side media uploads.}
+\resumeItem{}{Built a type-safe TypeScript Express backend API secured via Firebase Authentication that processes client-provided cloud storage links and publishes ingestion events to GCP Pub/Sub.}
+\resumeItem{}{Designed a GCP Pub/Sub subscriber on Cloud Run orchestrating a parallel LangGraph DAG over Gemini 2.5 Flash utilizing Overestimator, Underestimator, and Overseer nodes to extract macronutrients and mental health metrics.}
 \resumeItemListEnd{}
 
-\projectSubheading{\href{https://github.com/Abhiroop25902/Video-AI-Upscaling}{AI Video Upscaling}}{Feb 2025}
+\projectSubheading{\href{https://sentinel.abhiroop.dev/}{Sentinel: Real-Time Monitoring Dashboard}}{Mar 2026}
+\resumeItemListStart{}
+\resumeItem{}{Built a high-frequency real-time monitoring dashboard using SolidJS, Firebase, Firestore, Tailwind CSS, and Web Workers to visualize up to 10,000 simulated login events in 30-second stress-test runs.}
+\resumeItem{}{Developed a Java Spring Boot backend with Spring WebFlux and virtual threads, using server-side Firebase Remote Config for runtime settings, Firestore-backed execution controls to prevent overlapping stress tests, and TTL cleanup to expire old login-event records.}
+\resumeItem{}{Implemented a decoupled ingestion pipeline using Google Cloud Pub/Sub, Cloud Run, and a horizontally scalable Java ingestor service, routing generic event payloads to type-specific Firestore write strategies to control database throughput.}
+\resumeItemListEnd{}
+
+\projectSubheading{\href{https://bnb-marathon-478216.web.app}{PCOD Nourish - AI Nutrition \& Meal Logging Platform}}{Nov 2025}
+\resumeItemListStart{}
+\resumeItem{}{Architected a responsive web application using React (Vite + Bun), Material-UI, and Zustand, enforcing strict client-side data validation via Zod schemas for multi-step onboarding and meal-logging flows.}
+\resumeItem{}{Developed a high-availability Google Cloud Run backend API integrated with Genkit (Gemini 2.5 Flash) to process real-time user requests, manage secure Firebase Cloud Storage photo uploads, and serve instant meal recommendations.}
+\resumeItem{}{Architected a daily Cloud Scheduler microservice to stream user records via Firestore, utilizing Firebase Genkit tool-calling to cross-reference meal logs and leverage schema-enforced generation to update user sensitivity profiles.}
+\resumeItem{}{Awarded 3rd Place out of numerous competing teams at the Google Build and Blog Hackathon, Hyderabad, for engineering a working, end-to-end full-stack prototype within a 48-hour time constraint.}
+\resumeItemListEnd{}
+
+\projectSubheading{\href{https://github.com/Abhiroop25902/Video-AI-Upscaling}{AI Video Upscaling}}{Feb 2022}
 \resumeItemListStart{}
 \resumeItem{}{Scaled EDSR Image SuperResolution Model to handle video resolution upscale to three times its original dimensions.}
 \resumeItem{}{Reached 2.0 sec/frame on 500$\times$280 inputs and 2.53 sec/frame on 640$\times$360 inputs using a Google Colab dedicated GPU.}
@@ -209,44 +214,42 @@
 
 \resumeSubheading{\href{https://github.com/Abhiroop25902/CS-2271-Algo-Lab/tree/master/Assignment\%202/Q2}{Analysis of Disjoint Set Operations}}{IIEST Shibpur}
 {Algorithm Lab (CS2771) under the supervision of \href{https://www.iiests.ac.in/IIEST/Faculty/cs-abhik}{Prof. Abhik Mukherjee}}{Apr 2021 {-} May 2021}
-\resumeItemListStart{}\vspace{-2pt}
+\resumeItemListStart{}
 \resumeItem{}{Implemented linked-list-based and tree-based Disjoint Set (Union-Find) data structures in C++.}
 \resumeItem{}{Evaluated performance on large real-world graph datasets:}
-\vspace{-2pt}
+\vspace{-3pt}
 \resumeItemListStart{}
-\resumeSubItem{}{KONECT Western USA Roadmap Graph}\vspace{2pt}
-\resumeSubItem{}{SNAP Facebook Social Circle Graph}\vspace{2pt}
-\resumeSubItem{}{SNAP Epinions Social Network Graph}\vspace{2pt}
-\resumeSubItem{}{SNAP LiveJournal Social Network Graph}\vspace{2pt}
-\resumeItemListEnd{}
+\resumeSubItem{}{KONECT Western USA Roadmap Graph}
 \vspace{2pt}
+\resumeSubItem{}{SNAP Facebook Social Circle Graph}
+\vspace{2pt}
+\resumeSubItem{}{SNAP Epinions Social Network Graph}
+\vspace{2pt}
+\resumeSubItem{}{SNAP LiveJournal Social Network Graph}
+\vspace{2pt}
+\resumeItemListEnd{}
 \resumeItem{}{Measured running times on an Intel Core i5{-}8265U, 8 GB RAM, using WSL Ubuntu on Windows 10.}
 \resumeItemListEnd{}
 
 \resumeSubheading{\href{https://github.com/Abhiroop25902/CS-2271-Algo-Lab/tree/master/Assignment\%201}{Analysis of Running Time Complexity of Sorting Algorithms}}{IIEST Shibpur}
 {Algorithm Lab (CS2771) under the supervision of \href{https://www.iiests.ac.in/IIEST/Faculty/cs-abhik}{Prof. Abhik Mukherjee}}{Feb 2021 {-} Apr 2021}
 \resumeItemListStart{}
-\vspace{-2pt}
 \resumeItem{}{Generated uniformly and normally distributed datasets as inputs for sorting in C++.}
-\resumeItem{}{Implemented Merge Sort, Quick Sort, Randomized Quick Sort, Median-of-Medians Quick Sort, and Bucket Sort as a team of three.}
+\resumeItem{}{Implemented Merge Sort, Quick Sort, Randomized Quick Sort, Median-of-Medians Quick Sort, and Bucket Sort}
 \resumeItem{}{Analyzed swap counts and execution times across varying input sizes for both distributions.}
 \resumeItemListEnd{}
 
 \resumeSubheading{\href{https://github.com/soft-coded/MPNewRepo}{Object Recognition for Observing Social Distancing}}{IIEST Shibpur}
 {Minor Project (CS2291) under the supervision of \href{https://www.iiests.ac.in/IIEST/Faculty/cs-samit}{Prof. Samit Biswas}}{Sep 2020 {-} Jan 2021}
 \resumeItemListStart{}
-\vspace{-2pt}
 \resumeItem{}{Deployed a pre-trained YOLOv3 model to detect people in video frames with approximately 90\% accuracy.}
 \resumeItem{}{Extended the system to compute pairwise distances between detected individuals to monitor social distancing.}
 \resumeItem{}{Collaborated with a 5-member team to scale the pipeline, achieving an average of 8 fps on a Google Colab dedicated GPU.}
 \resumeItemListEnd{}
 
-
-\vspace{-5pt}
 \resumeSubHeadingListEnd{}
 
 %-----------Positions Of Responsibility-----------------
-\vspace{5pt}
 \section{Positions Of Responsibility}
 \resumeSubHeadingListStart{}
 
@@ -279,7 +282,6 @@
 
 
 %-----------Awards-----------------
-\vspace{5pt}
 \section{Awards}
 \begin{description}[font=$\bullet$]
   \item {3rd Position, Google Build and Blog Hackathon, Hyderabad {-} Nov 2025}
@@ -291,10 +293,9 @@
   \item {3176th Rank, Google Kickstart Round D {-} Jul 2021}
   \vspace{-5pt}
 \end{description}
-\vspace{-5pt}
 
 %-----------Certifications-----------------
-\vspace{5pt}
+\vspace{-5pt}
 \section{Certifications}
 \begin{description}[font=$\bullet$]
   \item {\href{https://ude.my/UC-c9298d56-a0ea-4c20-aa43-cfb69113dc68}{Java Programming for Complete Beginners} {-} Udemy, Jun 2025}
@@ -322,6 +323,5 @@
   \item {\href{https://www.coursera.org/account/accomplishments/specialization/certificate/AWLFYFZRNC7K}{Google IT Support Specialization} {-} LinkedIn, Aug 2020}
   \vspace{-5pt}
 \end{description}
-\vspace{-5pt}
 
 \end{document}
