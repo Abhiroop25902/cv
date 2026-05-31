@@ -101,9 +101,13 @@
 %-----------Skills-----------------
 \section{Skills Summary}
 \resumeSubHeadingListStart{}
-\resumeSubItem{Languages:}{~~~~~~~~~~~~~~~~~~~~~JavaScript, TypeScript, Java, Python, C++, HTML, CSS}
-\resumeSubItem{Frameworks/Libraries:}{~~~~React, Express, SuiteScript, UIF, TensorFlow, OpenCV, Scikit-learn}
-\resumeSubItem{Platforms:}{~~~~~~~~~~~~~~~~~~~~~~NetSuite, Google Cloud, Google Colab}
+\resumeSubItem{Languages: }{JavaScript, TypeScript, Java, Python, C++, HTML, CSS, Groovy}
+\resumeSubItem{Frameworks \& Libraries: }{Spring Boot (with WebFlux), React 19, SolidJS, LangGraph, Genkit, JAX-RS, Guice, Express}
+\resumeSubItem{Enterprise Systems: }{NetSuite ERP Architecture (SuiteScript, UIF Framework, SuiteQL, SuiteAnalytics)}
+\resumeSubItem{Client-Side Optimization: }{Asynchronous UI Rendering (via Web Workers), Browser Performance Tuning}
+\resumeSubItem{Cloud \& Infrastructure: }{Google Cloud Platform (Pub/Sub, Cloud Run, Cloud DNS, Firestore, Firebase, Cloud Scheduler, Cloud Secret Manager, Firebase Remote Config)}
+\resumeSubItem{Quality Assurance \& Tooling: }{CI/CD Pipelines, End-to-End UI Automation (Groovy/XPath Validation), Git}
+\resumeSubItem{Architectural Paradigms: }{Multi-Agent LLM Orchestration, Reactive \& Async Streams, Virtual Threads, Low-Level Design (LLD) Patterns, Object-Oriented Design (OOD)}
 \resumeSubHeadingListEnd{}
 %-----------Experience-----------------
 \vspace{-5pt}
@@ -113,7 +117,8 @@
 \resumeSubheading{Application Software Engineer 2}{Jun 2026 {-} Present}
 {\href{https://www.oracle.com/in/index.html}{Oracle India Private Limited}}{Hyderabad}
 \resumeItemListStart{}
-\resumeItem{}{Built Java backend APIs for an internal NetSuite Manufacturing dashboard PoC using a layered controller-service-DAO architecture, with SQL-backed data access, DTO-based payloads, persisted dashboard configuration, metadata migration scripts, and a browser-facing dashboard endpoint.}
+\resumeItem{}{Provisioned an independent application link within native NetSuite Center Tabs navigation to surface an internal Manufacturing dashboard PoC built as a Single Page Application (SPA) using the native UIF framework.}
+\resumeItem{}{Engineered a layered architecture for supporting Java backend APIs utilizing JAX-RS and Guice to execute portlet-specific SQL queries to deliver dashboard data, while integrating a custom database configuration store to dynamically manage and persist UI layout states.}
 \resumeItem{}{Contributing to defect resolution across NetSuite manufacturing inquiry workflows, improving consistency of data presentation across related ERP pages.}
 \resumeItemListEnd{}
 
@@ -127,7 +132,7 @@
 \resumeItem{}{Contributed to the Benchmark 360 v2.0.0 release by implementing preference-page customization for KPI ordering and visibility, preserving compatibility with existing preference configurations, creating SuiteAnalytics Workbook-backed KPI functionality, and supporting public rollout.}
 \resumeItem{}{Improved Benchmark 360 release quality by raising CI automation pass rate from 68.5\% to 91.22\% and adding Groovy/XPath-based browser automation coverage for KPI validation.}
 \resumeItem{}{Conducted technical discovery for cross-account NetSuite integrations, evaluating RESTlet/SuiteTalk communication, token-based authorization approaches, and high fan-in scalability risks; documented findings to support future implementation teams.}
-\resumeItem{}{Ranked Top 30 worldwide and Top 3 in India in Oracle NetSuite's global AI Hackathon for developing an LLM-powered analytics assistant.}
+\resumeItem{}{Ranked Top 30 worldwide and Top 3 in India in Oracle NetSuite's Global AI Hackathon for developing an LLM-powered analytics assistant.}
 \resumeItemListEnd{}
 
 \resumeSubheading{Flutter Developer Intern}{Mar 2023 {-} May 2023}
@@ -156,7 +161,7 @@
 \resumeSubHeadingListStart{}
 \resumeSubheading{Indian Institute of Engineering Science and Technology, Shibpur}{Howrah, India}
 {Bachelor of Technology {-} Computer Science and Technology;  CGPA:~9.64}{July 2019 {-} June 2023}
-{\scriptsize \textit{ \footnotesize{\newline{}\textbf{Courses:} Data Structures and Algorithms, Database Management Systems, Operating Systems, Computer Networks}}}
+{ \footnotesize{\newline{}\textbf{Foundational Competencies: }Algorithms \& Theory (Design \& Analysis of Algorithms, Graph Algorithms, Graph Theory, Discrete Structures); AI \& Security (Machine Learning, Artificial Intelligence, Information Security \& Cryptography)}}
 
 \resumeSubheading{Kendriya Vidyalaya Koliwada}{Mumbai, India}
 {10 CGPA AISSE, 2017; 96.2\% AISSCE, 2019}{March 2007 {-} June 2019}
@@ -202,90 +207,28 @@
 \resumeItemListStart{}
 \resumeItem{}{Scaled EDSR Image SuperResolution Model to handle video resolution upscale to three times its original dimensions.}
 \resumeItem{}{Reached 2.0 sec/frame on 500$\times$280 inputs and 2.53 sec/frame on 640$\times$360 inputs using a Google Colab dedicated GPU.}
-\resumeItem{}{Project has accumulated 56 GitHub stars to date.}
-\resumeItemListEnd{}
-
-\projectSubheading{\href{https://github.com/Abhiroop25902/CoWin-Checker}{CoWin Checker}}{June 2021}
-\resumeItemListStart{}
-\resumeItem{}{Built a Python script that periodically checked CoWin servers for available vaccination slots filtered by location and age group.}
-\resumeItem{}{Added OS-level notifications for real-time alerts when slots opened.}
-\resumeItem{}{Detected an available vaccination slot within two days of continuous operation.}
-\resumeItemListEnd{}
-
-\resumeSubheading{\href{https://github.com/Abhiroop25902/CS-2271-Algo-Lab/tree/master/Assignment\%202/Q2}{Analysis of Disjoint Set Operations}}{IIEST Shibpur}
-{Algorithm Lab (CS2771) under the supervision of \href{https://www.iiests.ac.in/IIEST/Faculty/cs-abhik}{Prof. Abhik Mukherjee}}{Apr 2021 {-} May 2021}
-\resumeItemListStart{}
-\resumeItem{}{Implemented linked-list-based and tree-based Disjoint Set (Union-Find) data structures in C++.}
-\resumeItem{}{Evaluated performance on large real-world graph datasets:}
-\vspace{-3pt}
-\resumeItemListStart{}
-\resumeSubItem{}{KONECT Western USA Roadmap Graph}
-\vspace{2pt}
-\resumeSubItem{}{SNAP Facebook Social Circle Graph}
-\vspace{2pt}
-\resumeSubItem{}{SNAP Epinions Social Network Graph}
-\vspace{2pt}
-\resumeSubItem{}{SNAP LiveJournal Social Network Graph}
-\vspace{2pt}
-\resumeItemListEnd{}
-\resumeItem{}{Measured running times on an Intel Core i5{-}8265U, 8 GB RAM, using WSL Ubuntu on Windows 10.}
-\resumeItemListEnd{}
-
-\resumeSubheading{\href{https://github.com/Abhiroop25902/CS-2271-Algo-Lab/tree/master/Assignment\%201}{Analysis of Running Time Complexity of Sorting Algorithms}}{IIEST Shibpur}
-{Algorithm Lab (CS2771) under the supervision of \href{https://www.iiests.ac.in/IIEST/Faculty/cs-abhik}{Prof. Abhik Mukherjee}}{Feb 2021 {-} Apr 2021}
-\resumeItemListStart{}
-\resumeItem{}{Generated uniformly and normally distributed datasets as inputs for sorting in C++.}
-\resumeItem{}{Implemented Merge Sort, Quick Sort, Randomized Quick Sort, Median-of-Medians Quick Sort, and Bucket Sort}
-\resumeItem{}{Analyzed swap counts and execution times across varying input sizes for both distributions.}
-\resumeItemListEnd{}
-
-\resumeSubheading{\href{https://github.com/soft-coded/MPNewRepo}{Object Recognition for Observing Social Distancing}}{IIEST Shibpur}
-{Minor Project (CS2291) under the supervision of \href{https://www.iiests.ac.in/IIEST/Faculty/cs-samit}{Prof. Samit Biswas}}{Sep 2020 {-} Jan 2021}
-\resumeItemListStart{}
-\resumeItem{}{Deployed a pre-trained YOLOv3 model to detect people in video frames with approximately 90\% accuracy.}
-\resumeItem{}{Extended the system to compute pairwise distances between detected individuals to monitor social distancing.}
-\resumeItem{}{Collaborated with a 5-member team to scale the pipeline, achieving an average of 8 fps on a Google Colab dedicated GPU.}
+\resumeItem{}{Project has accumulated 56 GitHub stars and 6 forks to date.}
 \resumeItemListEnd{}
 
 \resumeSubHeadingListEnd{}
 
 %-----------Positions Of Responsibility-----------------
-\section{Positions Of Responsibility}
+\section{Leadership \& Positions Of Responsibility}
 \resumeSubHeadingListStart{}
 
-\resumeSubheading{Flutter Facilitator}{Feb 2022 {-} Mar 2022}
-{\href{https://www.youtube.com/channel/UCkArLcgek88KQMbIu2kmygQ}{Google Developers Students Club, IIEST Shibpur}}{IIEST, Shibpur}
+\resumeSubheading{Flutter Facilitator \& Content Operations Lead}{Jan 2021 {-} Jul 2022}
+{\href{https://www.youtube.com/channel/UCkArLcgek88KQMbIu2kmygQ}{Google Developer Student Clubs (GDSC) \& CodeIIEST}}{IIEST, Shibpur}
 \resumeItemListStart{}
-\resumeItem{}{As a Flutter Facilitator, I conducted five sessions to provide hands-on experience on app development with Flutter.}
-\resumeItem{}{During this period, I also managed a discussion forum to inform all participants regarding doubts and career opportunities.}
+\resumeItem{Technical Instruction: }{Appointed as Flutter Facilitator; designed and published a \href{https://www.youtube.com/playlist?list=PLg6L3rOxe-knQDKI1Vvq4rP2AQAhojbiK}{5-part instructional course} covering declarative UI architectures, hierarchical navigation, Provider-based state management, and asynchronous REST API integration.}
+\resumeItem{Operational Oversight: }{Managed the content production workflow for \href{https://www.youtube.com/@dsciiest3740}{GDSC}, and \href{https://www.youtube.com/@CodeIIEST/featured}{CodeIIEST}  tracks, delegating video editing, graphic asset design, and metadata copywriting across the media team; executed final quality reviews to successfully deliver 40+ optimized technical session streams.}
 \resumeItemListEnd{}
 
-\resumeSubheading{Media Lead}{Aug 2021 {-} Jul 2022}
-{\href{https://www.youtube.com/channel/UCkArLcgek88KQMbIu2kmygQ}{Google Developers Students Club, IIEST Shibpur}}{IIEST, Shibpur}
-\resumeItemListStart{}
-\resumeItem{}{As a Media Lead, my primary objectives are to make sure all the sessions are conducted smoothly, with proper recording and uploading of sessions to YouTube.}
-\resumeItem{}{We have successfully conducted 40+ sessions smoothly and are available to watch on our YouTube channel.}
-\resumeItemListEnd{}
-
-\resumeSubheading{Video Production Manager}{Jan 2021 {-} Jul 2022}
-{\href{https://www.youtube.com/channel/UC6tDcfCbYl8RE7KuFwCVD6w}{CodeIIEST}}{IIEST, Shibpur}
-\resumeItemListStart{}
-\resumeItem{}{Developed an easy-to-follow methodology for Recording, Editing, and Uploading the CodeIIEST Sessions to YouTube}
-\resumeItemListEnd{}
-
-\resumeSubheading{Video Editor}{Sept 2020 {-} Jan 2021}
-{\href{https://www.youtube.com/channel/UCgZdehjLg__QLe7bbxxXEYw}{Academic Society of Computer Engineers}}{IIEST, Shibpur}
-\resumeItemListStart{}
-\resumeItem{}{Edited 12 ASCE Session Recordings of ``The Tech Talk'' using Premiere Pro, for YouTube Uploads}
-\resumeItemListEnd{}
 \resumeSubHeadingListEnd{}
 
 
 %-----------Awards-----------------
 \section{Awards}
 \begin{description}[font=$\bullet$]
-  \item {3rd Position, Google Build and Blog Hackathon, Hyderabad {-} Nov 2025}
-  \vspace{-5pt}
   \item {1st Position, Brain Dead, ML Hackathon by ASCE-IIEST {-} Mar 2023}
   \vspace{-5pt}
   \item {284th Rank, Amazon ML Challenge {-} Aug 2021}
@@ -295,33 +238,33 @@
 \end{description}
 
 %-----------Certifications-----------------
-\vspace{-5pt}
-\section{Certifications}
-\begin{description}[font=$\bullet$]
-  \item {\href{https://ude.my/UC-c9298d56-a0ea-4c20-aa43-cfb69113dc68}{Java Programming for Complete Beginners} {-} Udemy, Jun 2025}
-  \vspace{-5pt}
-  \item {\href{https://www.credly.com/badges/71653a71-8c4f-460f-a274-63d57f3f89c5/public_url}{Basics of Quantum Information} {-} IBM, Aug 2024}
-  \vspace{-5pt}
-  \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEiOWM-L1jCBw/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1724600153661?e=1764806400&v=beta&t=kfDgF3o1Hc5H_CF6pVtfkzoeHQQVM3mbAc0gLxw4Jfc}{Database Foundations: Intro to Databases} {-} LinkedIn, Aug 2024}
-  \vspace{-5pt}
-  \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEpOu_Cfs-nNQ/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1724948891415?e=1764806400&v=beta&t=HGR_7e58YHsxdSQ2Ett6-f-i1NKooMPnjknzr1UKmH0}{Learning End-to-End Testing with Jest} {-} LinkedIn, Aug 2024}
-  \vspace{-5pt}
-  \item {\href{https://www.credly.com/badges/6216881b-da85-4481-a46b-fdc2682dbd09/public_url}{Node.js Essentials} {-} O'Reilly, Aug 2024}
-  \vspace{-5pt}
-  \item {\href{https://www.coursera.org/account/accomplishments/professional-cert/certificate/4YDYEPYSU5HR}{Google Cybersecurity} {-} O'Reilly, Aug 2024}
-  \vspace{-5pt}
-  \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQGXRWZjPTYkIQ/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1712853365516?e=1764806400&v=beta&t=0WthfVbnTaeSyVhD15tuTrNdx5VO9-8saJeWPWr56as}{React: Creating and Hosting a Full Stack Site} {-} LinkedIn, Apr 2024}
-  \vspace{-5pt}
-  \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQENjp6YGbr3SA/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1699948995097?e=1764806400&v=beta&t=fVrd-gRN0oGUaDviYA4uz1XL14OkB9ZCn6Ww6z1jAmA}{Learning Docker} {-} LinkedIn, Aug 2024}
-  \vspace{-5pt}
-  \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEKq5sgsHkO0A/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1699949063764?e=1764806400&v=beta&t=K-BZ7OLoYCmpIy9mnH3e0izAWIBrEYWloZfOTu-Lacs}{Scrum: The Basics} {-} LinkedIn, Jan 2021}
-  \vspace{-5pt}
-  \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEJZ9Eif9JaTg/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1699949143420?e=1764806400&v=beta&t=Az07_isdSAvaev1nZGMQmX3oiHe4dYpM9OXOaQhros8}{Accounting Foundations} {-} LinkedIn, Jan 2021}
-  \vspace{-5pt}
-  \item {\href{https://learn.nvidia.com/certificates?id=CMBvndSaRPy1UgqyC79Wcg}{Getting Started with Deep Learning} {-} NVIDIA, Jan 2021}
-  \vspace{-5pt}
-  \item {\href{https://www.coursera.org/account/accomplishments/specialization/certificate/AWLFYFZRNC7K}{Google IT Support Specialization} {-} LinkedIn, Aug 2020}
-  \vspace{-5pt}
-\end{description}
+% \vspace{-5pt}
+% \section{Certifications}
+% \begin{description}[font=$\bullet$]
+%   \item {\href{https://ude.my/UC-c9298d56-a0ea-4c20-aa43-cfb69113dc68}{Java Programming for Complete Beginners} {-} Udemy, Jun 2025}
+%   \vspace{-5pt}
+%   \item {\href{https://www.credly.com/badges/71653a71-8c4f-460f-a274-63d57f3f89c5/public_url}{Basics of Quantum Information} {-} IBM, Aug 2024}
+%   \vspace{-5pt}
+%   \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEiOWM-L1jCBw/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1724600153661?e=1764806400&v=beta&t=kfDgF3o1Hc5H_CF6pVtfkzoeHQQVM3mbAc0gLxw4Jfc}{Database Foundations: Intro to Databases} {-} LinkedIn, Aug 2024}
+%   \vspace{-5pt}
+%   \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEpOu_Cfs-nNQ/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1724948891415?e=1764806400&v=beta&t=HGR_7e58YHsxdSQ2Ett6-f-i1NKooMPnjknzr1UKmH0}{Learning End-to-End Testing with Jest} {-} LinkedIn, Aug 2024}
+%   \vspace{-5pt}
+%   \item {\href{https://www.credly.com/badges/6216881b-da85-4481-a46b-fdc2682dbd09/public_url}{Node.js Essentials} {-} O'Reilly, Aug 2024}
+%   \vspace{-5pt}
+%   \item {\href{https://www.coursera.org/account/accomplishments/professional-cert/certificate/4YDYEPYSU5HR}{Google Cybersecurity} {-} O'Reilly, Aug 2024}
+%   \vspace{-5pt}
+%   \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQGXRWZjPTYkIQ/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1712853365516?e=1764806400&v=beta&t=0WthfVbnTaeSyVhD15tuTrNdx5VO9-8saJeWPWr56as}{React: Creating and Hosting a Full Stack Site} {-} LinkedIn, Apr 2024}
+%   \vspace{-5pt}
+%   \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQENjp6YGbr3SA/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1699948995097?e=1764806400&v=beta&t=fVrd-gRN0oGUaDviYA4uz1XL14OkB9ZCn6Ww6z1jAmA}{Learning Docker} {-} LinkedIn, Aug 2024}
+%   \vspace{-5pt}
+%   \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEKq5sgsHkO0A/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1699949063764?e=1764806400&v=beta&t=K-BZ7OLoYCmpIy9mnH3e0izAWIBrEYWloZfOTu-Lacs}{Scrum: The Basics} {-} LinkedIn, Jan 2021}
+%   \vspace{-5pt}
+%   \item {\href{https://media.licdn.com/dms/document/media/v2/D562DAQEJZ9Eif9JaTg/profile-treasury-document-pdf-analyzed/profile-treasury-document-pdf-analyzed/0/1699949143420?e=1764806400&v=beta&t=Az07_isdSAvaev1nZGMQmX3oiHe4dYpM9OXOaQhros8}{Accounting Foundations} {-} LinkedIn, Jan 2021}
+%   \vspace{-5pt}
+%   \item {\href{https://learn.nvidia.com/certificates?id=CMBvndSaRPy1UgqyC79Wcg}{Getting Started with Deep Learning} {-} NVIDIA, Jan 2021}
+%   \vspace{-5pt}
+%   \item {\href{https://www.coursera.org/account/accomplishments/specialization/certificate/AWLFYFZRNC7K}{Google IT Support Specialization} {-} LinkedIn, Aug 2020}
+%   \vspace{-5pt}
+% \end{description}
 
 \end{document}
