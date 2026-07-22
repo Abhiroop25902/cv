@@ -1,3 +1,13 @@
 .idea
+.serena
 out
 .DS_Store
+personal-context.md
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
