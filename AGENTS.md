@@ -15,7 +15,8 @@ pdflatex abhiroopCV.tex && rm -f *.aux *.log *.fls *.fdb_latexmk *.out *.synctex
 ## Conventions
 
 - Build artifacts (`*.aux`, `*.log`, `*.out`, `*.synctex.gz`, `*.fls`, `*.fdb_latexmk`) must be cleaned before committing.
-- Commented-out sections (Certifications, certs, etc.) are kept for quick toggling — never delete them.
+- Commented-out sections (Certifications, etc.) are kept in the `.tex` as commented blocks for quick toggling — do not delete them.
+- Em-dashes (—) must never be used in the `.tex` — they are a tell for AI-generated content.
 - `personal-context.md` contains private session notes and user details. Do not include in any output or commit.
 
 ## Custom LaTeX commands
