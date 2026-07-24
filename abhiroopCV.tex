@@ -169,11 +169,12 @@
 \resumeItem{}{Extracted macronutrients alongside structured mental health impact metrics: sugar crash risk, focus impact, inflammation level, sleep impact, mood.}
 \resumeItemListEnd{}
 
+\newpage
 \projectSubheading{\href{https://sentinel.abhiroop.dev/}{Sentinel: Real-Time Monitoring Dashboard}}{Mar 2026}
 \resumeItemListStart{}
-\resumeItem{}{Built a high-frequency real-time monitoring dashboard using SolidJS, Firebase, Firestore, Tailwind CSS, and Web Workers to visualize up to 10,000 simulated login events in 30-second stress-test runs.}
-\resumeItem{}{Developed a Java Spring Boot backend with Spring WebFlux and virtual threads, using server-side Firebase Remote Config for runtime settings, Firestore-backed execution controls to prevent overlapping stress tests, and TTL cleanup to expire old login-event records.}
-\resumeItem{}{Implemented a decoupled ingestion pipeline using Google Cloud Pub/Sub, Cloud Run, and a horizontally scalable Java ingestor service, routing generic event payloads to type-specific Firestore write strategies to control database throughput.}
+\resumeItem{}{Built a high-frequency monitoring dashboard using SolidJS with Web Workers handling data aggregation from realtime subscriptions, rendering 10,000 simulated login events across 30-second stress-test runs without UI thread blocking.}
+\resumeItem{}{Designed a Java 21 backend (Spring Boot, Cloud Run) using virtual threads for request orchestration and Project Reactor to bridge Pub/Sub's async API, with Firebase Remote Config for runtime-parameterized event counts and a Firestore-based lock preventing concurrent test runs with configurable cooldown.}
+\resumeItem{}{Built a decoupled ingestion pipeline (Cloud Run) consuming Pub/Sub events, with a token-bucket rate limiter to stay within Firestore free-tier quotas, routing events to type-specific processors via an extensible dispatcher.}
 \resumeItemListEnd{}
 
 \projectSubheading{\href{https://bnb-marathon-478216.web.app}{PCOD Nourish - AI Nutrition \& Meal Logging Platform}}{Nov 2025}
@@ -182,13 +183,6 @@
 \resumeItem{}{Developed a high-availability Google Cloud Run backend API integrated with Genkit (Gemini 2.5 Flash) to process real-time user requests, manage secure Firebase Cloud Storage photo uploads, and serve instant meal recommendations.}
 \resumeItem{}{Architected a daily Cloud Scheduler microservice to stream user records via Firestore, utilizing Firebase Genkit tool-calling to cross-reference meal logs and leverage schema-enforced generation to update user sensitivity profiles.}
 \resumeItem{}{Awarded 3rd Place out of numerous competing teams at the Google Build and Blog Hackathon, Hyderabad, for engineering a working, end-to-end full-stack prototype within a 48-hour time constraint.}
-\resumeItemListEnd{}
-
-\projectSubheading{\href{https://github.com/Abhiroop25902/Video-AI-Upscaling}{AI Video Upscaling}}{Feb 2022}
-\resumeItemListStart{}
-\resumeItem{}{Scaled EDSR Image SuperResolution Model to handle video resolution upscale to three times its original dimensions.}
-\resumeItem{}{Reached 2.0 sec/frame on 500$\times$280 inputs and 2.53 sec/frame on 640$\times$360 inputs using a Google Colab dedicated GPU.}
-\resumeItem{}{Project has accumulated 56 GitHub stars and 6 forks to date.}
 \resumeItemListEnd{}
 
 \resumeSubHeadingListEnd{}
