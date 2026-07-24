@@ -10,7 +10,7 @@
 % https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome
 % -----------------------------------------------------------------------------------------------------
 
-\documentclass[a4paper,20pt]{article}
+\documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -169,7 +169,6 @@
 \resumeItem{}{Extracted macronutrients alongside structured mental health impact metrics: sugar crash risk, focus impact, inflammation level, sleep impact, mood.}
 \resumeItemListEnd{}
 
-\newpage
 \projectSubheading{\href{https://sentinel.abhiroop.dev/}{Sentinel: Real-Time Monitoring Dashboard}}{Mar 2026}
 \resumeItemListStart{}
 \resumeItem{}{Built a high-frequency monitoring dashboard using SolidJS with Web Workers handling data aggregation from realtime subscriptions, rendering 10,000 simulated login events across 30-second stress-test runs without UI thread blocking.}
@@ -179,10 +178,10 @@
 
 \projectSubheading{\href{https://bnb-marathon-478216.web.app}{PCOD Nourish - AI Nutrition \& Meal Logging Platform}}{Nov 2025}
 \resumeItemListStart{}
-\resumeItem{}{Architected a responsive web application using React (Vite + Bun), Material-UI, and Zustand, enforcing strict client-side data validation via Zod schemas for multi-step onboarding and meal-logging flows.}
-\resumeItem{}{Developed a high-availability Google Cloud Run backend API integrated with Genkit (Gemini 2.5 Flash) to process real-time user requests, manage secure Firebase Cloud Storage photo uploads, and serve instant meal recommendations.}
-\resumeItem{}{Architected a daily Cloud Scheduler microservice to stream user records via Firestore, utilizing Firebase Genkit tool-calling to cross-reference meal logs and leverage schema-enforced generation to update user sensitivity profiles.}
-\resumeItem{}{Awarded 3rd Place out of numerous competing teams at the Google Build and Blog Hackathon, Hyderabad, for engineering a working, end-to-end full-stack prototype within a 48-hour time constraint.}
+\resumeItem{}{Built a React 19 (Vite + Bun) client with Material-UI and Zustand, enforcing end-to-end type safety via Zod schemas across multi-step onboarding, meal photo uploads to Cloud Storage, and AI-recommendation workflows.}
+\resumeItem{}{Developed a Cloud Run backend (Express 5, Bun, Genkit 1.27) integrating Gemini 2.5 Flash for structured macro extraction from meal photos and personalized PCOD-aware meal recommendations stored in Firestore.}
+\resumeItem{}{Designed a daily Cloud Scheduler microservice that streams all user records via Firestore and applies Genkit tool-calling to cross-reference 24-hour meal logs, iteratively updating sensitivity profiles through schema-enforced LLM generation.}
+\resumeItem{}{Awarded 3rd Place out of numerous competing teams at the Google Build and Blog Hackathon, Hyderabad, for engineering a working end-to-end full-stack prototype within a 48-hour constraint.}
 \resumeItemListEnd{}
 
 \resumeSubHeadingListEnd{}
@@ -190,17 +189,16 @@
 %-----------Skills-----------------
 \section{Skills Summary}
 \resumeSubHeadingListStart{}
-\resumeSubItem{Languages: }{JavaScript, TypeScript, Java, Python, C++, HTML, CSS, Groovy}
-\resumeSubItem{Frameworks \& Libraries: }{Spring Boot (with WebFlux), React 19, SolidJS, LangGraph, Genkit, JAX-RS, Guice, Express}
-\resumeSubItem{Enterprise Systems: }{NetSuite ERP Architecture (SuiteScript, UIF Framework, SuiteQL, SuiteAnalytics)}
-\resumeSubItem{Client-Side Optimization: }{Asynchronous UI Rendering (via Web Workers), Browser Performance Tuning}
-\resumeSubItem{Cloud \& Infrastructure: }{Google Cloud Platform (Pub/Sub, Cloud Run, Cloud DNS, Firestore, Firebase, Cloud Scheduler, Cloud Secret Manager, Firebase Remote Config)}
-\resumeSubItem{Quality Assurance \& Tooling: }{CI/CD Pipelines, End-to-End UI Automation (Groovy/XPath Validation), Git}
-\resumeSubItem{Architectural Paradigms: }{Multi-Agent LLM Orchestration, Reactive \& Async Streams, Virtual Threads, Low-Level Design (LLD) Patterns, Object-Oriented Design (OOD)}
+\resumeSubItem{Languages: }{Java, TypeScript, JavaScript, Python, Groovy, HTML, CSS}
+\resumeSubItem{Frameworks \& Libraries: }{Spring Boot, LangGraph, Genkit, React 19, JAX-RS, Guice, Express, SolidJS, Bun}
+\resumeSubItem{Enterprise Systems: }{NetSuite ERP (SuiteScript, UIF Framework, SuiteQL, SuiteAnalytics)}
+\resumeSubItem{Cloud \& Infrastructure: }{Google Cloud Platform (Cloud Run, Firestore, Pub/Sub, Cloud Storage, Vertex AI, Cloud Scheduler, Cloud Secret Manager, Firebase Remote Config, Cloud DNS), Docker}
+\resumeSubItem{Tools \& Quality: }{CI/CD Pipelines (TeamCity), End-to-End UI Automation (Groovy), Git}
+\resumeSubItem{Engineering Practices: }{Multi-Agent LLM Orchestration, Reactive \& Async Streams, Virtual Threads, High-Level Design (HLD), Low-Level Design (LLD), Object-Oriented Design}
 \resumeSubHeadingListEnd{}
 
-%-----------Positions Of Responsibility-----------------
-\section{Leadership \& Positions Of Responsibility}
+%-----------Leadership-----------------
+\section{Leadership}
 \resumeSubHeadingListStart{}
 
 \resumeSubheading{Flutter Facilitator \& Content Operations Lead}{Jan 2021 {-} Jul 2022}
@@ -219,8 +217,6 @@
   \item {1st Position, Brain Dead, ML Hackathon by ASCE-IIEST {-} Mar 2023}
   \vspace{-5pt}
   \item {284th Rank, Amazon ML Challenge {-} Aug 2021}
-  \vspace{-5pt}
-  \item {3176th Rank, Google Kickstart Round D {-} Jul 2021}
   \vspace{-5pt}
 \end{description}
 
