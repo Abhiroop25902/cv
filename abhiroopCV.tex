@@ -119,7 +119,8 @@
 \section{Publications}
 \resumeSubHeadingListStart{}
 \resumeSubheading{\href{https://link.springer.com/chapter/10.1007/978-981-99-3734-9_25}{Detection of Cipher Types Using Machine Learning Techniques}}{Aug 2023}
-{\small \textit{Computational Intelligence in Pattern Recognition} (CIPR 2022), Springer, LNNS 725, pp. 297--307.}{}
+{Co-author; supervised by \href{https://www.iiests.ac.in/IIEST/Faculty/cs-malay}{Prof. Malay Kule}}{}
+\par{\small \textit{Computational Intelligence in Pattern Recognition} (CIPR 2022), Springer, LNNS 725, pp. 297--307.}
 \vspace{-8pt}
 \resumeItemListStart{}
 \resumeItem{}{Proposed and implemented a ciphertext-to-image CNN approach, evaluating input representations and model capacity for classical cipher classification.}
@@ -170,7 +171,7 @@
 \projectSubheading{\href{https://food-tracker-25902.web.app/}{Mindful Bites: AI Mental Health \& Nutrition Tracker}}{Apr 2026}
 \resumeItemListStart{}
 \resumeItem{}{Developed a meal analysis application bridging nutrition and mental well-being, using React, TypeScript, and Tailwind v4 with Firebase Authentication and Cloud Storage for secure client-side image upload.}
-\resumeItem{}{Built a type-safe Express backend API that processes meal photo uploads via GCP Pub/Sub, using Firestore transactions for race-condition-free ingestion.}
+\resumeItem{}{Built a type-safe Express backend API that processes meal photo uploads via GCP Pub/Sub, using Firestore transactions to prevent concurrent processing of the same meal.}
 \resumeItem{}{Designed a parallel LangGraph DAG on Cloud Run with adversarial Overestimator and Underestimator nodes feeding a synthesis Overseer judge (Gemini 2.5 Flash via Vertex AI).}
 \resumeItem{}{Implemented structured meal analysis producing macronutrient estimates and model-generated well-being insights covering sugar crash risk, focus, inflammation, sleep, and mood.}
 \resumeItemListEnd{}
@@ -178,7 +179,8 @@
 \projectSubheading{\href{https://sentinel.abhiroop.dev/}{Sentinel: Real-Time Monitoring Dashboard}}{Mar 2026}
 \resumeItemListStart{}
 \resumeItem{}{Built a high-frequency monitoring dashboard using SolidJS with Web Workers handling data aggregation from realtime subscriptions, rendering 10,000 simulated login events across 30-second stress-test runs without UI thread blocking.}
-\resumeItem{}{Designed a Java 21 backend (Spring Boot, Cloud Run) using virtual threads for request orchestration and Project Reactor to bridge Pub/Sub's async API, with Firebase Remote Config for runtime-parameterized event counts and a Firestore-based lock preventing concurrent test runs with configurable cooldown.}
+\resumeItem{}{Designed a Java 21 backend (Spring Boot, Cloud Run) using virtual threads for request orchestration and Project Reactor to bridge Pub/Sub's asynchronous API.}
+\resumeItem{}{Used Firebase Remote Config to configure test event counts at runtime, with a Firestore lock to prevent concurrent test runs and a configurable cooldown between runs.}
 \resumeItem{}{Built a decoupled ingestion pipeline (Cloud Run) consuming Pub/Sub events, with a token-bucket rate limiter to stay within Firestore free-tier quotas, routing events to type-specific processors via an extensible dispatcher.}
 \resumeItemListEnd{}
 
