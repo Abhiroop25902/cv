@@ -117,16 +117,19 @@
   \item[\textbullet\ \textbf{Systems:}] Operating Systems, Database Management Systems, Data Communication \& Computer Networks, Information Security \& Cryptography
 \end{description}}
 
-{\small \textbf{Research Interests:} Large language model internals (attention mechanisms, KV-cache optimization, quantization, knowledge distillation); multi-agent orchestration with DAG-based agent communication and Model Context Protocol (MCP) integrations; on-device and hybrid cloud-local LLM architectures; practical ML system design for agentic workflows.}
+% {\small \textbf{Research Interests:} Large language model internals (attention mechanisms, KV-cache optimization, quantization, knowledge distillation); multi-agent orchestration with DAG-based agent communication and Model Context Protocol (MCP) integrations; on-device and hybrid cloud-local LLM architectures; practical ML system design for agentic workflows.}
 
 %-----------PUBLICATION-----------------
 \vspace{-5pt}
 \section{Publications}
 \resumeSubHeadingListStart{}
-\resumeSubheading{\href{https://link.springer.com/chapter/10.1007/978-981-99-3734-9_25}{Detection of Cipher Types Using Machine Learning Techniques}}{IIEST Shibpur}
-{Major Project (CS4291) under the supervision of \href{https://www.iiests.ac.in/IIEST/Faculty/cs-malay}{Prof. Malay Kule}}{Aug 2023}
+\resumeSubheading{\href{https://link.springer.com/chapter/10.1007/978-981-99-3734-9_25}{Detection of Cipher Types Using Machine Learning Techniques}}{Aug 2023}
+{A. Mukherjee, A. Sen, K. Bera, R. Ghosh, S. Mondal, S. Chakravarty, S. Sikdar, M. Kule}{}
+\par{\small \textit{Computational Intelligence in Pattern Recognition} (CIPR 2022), Springer, LNNS 725, pp. 297--307.}
 \resumeItemListStart{}
-\resumeItem{}{Achieved 96.72\% classification accuracy across Caesar, Affine, Vigenère, Substitution, and Rail-Fence ciphers using multi-shot prompting on the OPT Transformer model.}
+\vspace{-5pt}
+\resumeItem{}{Proposed and implemented a ciphertext-to-image CNN approach, evaluating input representations and model capacity for classical cipher classification.}
+\resumeItem{}{Jointly proposed the LLM-based classification approach, implemented Caesar encryption, and contributed to dataset preparation and comparative evaluation; the study achieved 96.72\% accuracy using fine-tuned OPT.}
 \resumeItemListEnd{}
 \resumeSubHeadingListEnd{}
 %-----------Experience-----------------
@@ -137,9 +140,9 @@
 \resumeSubheading{Application Software Engineer 2}{Jun 2026 {-} Present}
 {\href{https://www.oracle.com/in/index.html}{Oracle India Private Limited}}{Hyderabad}
 \resumeItemListStart{}
-\resumeItem{}{Engineered a Manufacturing Work Order Dashboard as the first Manufacturing Hyderabad feature delivered through the core product code path, using a Java backend (JAX-RS, Guice) with UIF frontend, establishing a development approach beyond traditional SuiteScript-based SuiteApps.}
-\resumeItem{}{Delivered a PoC that secured VP-level sponsorship, leading to a production rollout targeting 6,000+ manufacturing businesses (September release) with Translation, expanded KPI portlets, and additional product features.}
-\resumeItem{}{Guided two junior developers in productionizing the dashboard in close collaboration with the Brno Engineering team, establishing patterns documented as the reference standard for the wider Manufacturing Hyderabad team.}
+\resumeItem{}{Led development of NetSuite's Production Control Board using Java (JAX-RS, Guice) and UIF, delivering the Hyderabad Manufacturing team's first feature through the core product code path.}
+\resumeItem{}{Took Production Control Board from proof of concept to its September 2026 production release, making work order monitoring, component shortage visibility, and production KPIs available to 7,000+ manufacturing businesses.}
+\resumeItem{}{Guided three junior developers in developing Production Control Board, with Brno Engineering reviewing the code for production readiness; authored an internal development guide available across NetSuite.}
 \resumeItemListEnd{}
 
 \resumeSubheading{Software Developer}{July 2023 {-} Jun 2026}
@@ -162,6 +165,14 @@
 \section{Projects}
 \resumeSubHeadingListStart{}
 
+\projectSubheading{\href{https://github.com/Abhiroop25902/recall}{Recall: Persistent Memory for AI Agents}}{Sep 2026}
+\resumeItemListStart{}
+\resumeItem{}{Built a stateless Java 25/Spring Boot 4 service exposing four Model Context Protocol (MCP) tools for persistent project memory, integrated into personal AI agent workflows.}
+\resumeItem{}{Implemented semantic retrieval using 1,536-dimensional Gemini embeddings and Firestore cosine vector search; added cursor pagination and avoided embedding inference for empty project namespaces.}
+\resumeItem{}{Deployed on Google Cloud Run with bearer authentication backed by Secret Manager and a Cloud Build pipeline requiring automated tests to pass before deployment.}
+\resumeItem{}{Validated MCP transport, authentication, project scoping, and pagination with automated tests and deployed integration checks; measured 617 ms p95 end-to-end retrieval latency across 30 sequential warm requests.}
+\resumeItemListEnd{}
+
 \projectSubheading{\href{https://food-tracker-25902.web.app/}{Mindful Bites: AI Mental Health \& Nutrition Tracker}}{Apr 2026}
 \resumeItemListStart{}
 \resumeItem{}{Developed a meal analysis application bridging nutrition and mental well-being, using React 19, TypeScript, and Tailwind v4 with Firebase Authentication and Cloud Storage for secure client-side image upload.}
@@ -177,28 +188,21 @@
 \resumeItem{}{Built a decoupled ingestion pipeline (Cloud Run) consuming Pub/Sub events, with a token-bucket rate limiter to stay within Firestore free-tier quotas, routing events to type-specific processors via an extensible dispatcher.}
 \resumeItemListEnd{}
 
-\projectSubheading{\href{https://bnb-marathon-478216.web.app}{PCOD Nourish - AI Nutrition \& Meal Logging Platform}}{Nov 2025}
-\resumeItemListStart{}
-\resumeItem{}{Built a React 19 (Vite + Bun) client with Material-UI and Zustand, enforcing end-to-end type safety via Zod schemas across multi-step onboarding, meal photo uploads to Cloud Storage, and AI-recommendation workflows.}
-\resumeItem{}{Developed a Cloud Run backend (Express 5, Bun, Genkit 1.27) integrating Gemini 2.5 Flash for structured macro extraction from meal photos and personalized PCOD-aware meal recommendations stored in Firestore.}
-\resumeItem{}{Designed a daily Cloud Scheduler microservice that streams all user records via Firestore and applies Genkit tool-calling to cross-reference 24-hour meal logs, iteratively updating sensitivity profiles through schema-enforced LLM generation.}
-\resumeItem{}{Awarded 3rd Place out of numerous competing teams at the Google Build and Blog Hackathon, Hyderabad, for engineering a working end-to-end full-stack prototype within a 48-hour constraint.}
-\resumeItemListEnd{}
-
 \resumeSubHeadingListEnd{}
 
 %-----------Skills-----------------
 \section{Skills Summary}
 \resumeSubHeadingListStart{}
 \resumeSubItem{Languages: }{Java, TypeScript, JavaScript, Python, Groovy, HTML, CSS}
-\resumeSubItem{Frameworks \& Libraries: }{Spring Boot, LangGraph, Genkit, React 19, JAX-RS, Guice, Express, SolidJS, Bun}
+\resumeSubItem{Frameworks \& Libraries: }{Spring Boot, Spring AI, Project Reactor, LangGraph, Genkit, React 19, JAX-RS, Guice, Express, SolidJS, Bun}
 \resumeSubItem{Enterprise Systems: }{NetSuite ERP (SuiteScript, UIF Framework, SuiteQL, SuiteAnalytics)}
 \resumeSubItem{Cloud \& Infrastructure: }{Google Cloud Platform (Cloud Run, Firestore, Pub/Sub, Cloud Storage, Vertex AI, Cloud Scheduler, Cloud Secret Manager, Firebase Remote Config, Cloud DNS), Docker}
-\resumeSubItem{Tools \& Quality: }{CI/CD Pipelines (TeamCity), End-to-End UI Automation (Groovy), Git}
-\resumeSubItem{Engineering Practices: }{Multi-Agent LLM Orchestration, Reactive \& Async Streams, Virtual Threads, High-Level Design (HLD), Low-Level Design (LLD), Object-Oriented Design}
+\resumeSubItem{Tools \& Quality: }{CI/CD Pipelines (TeamCity, Google Cloud Build), End-to-End UI Automation (Groovy), Git}
+\resumeSubItem{AI \& Systems: }{Multi-Agent LLM Orchestration, Model Context Protocol (MCP), Semantic Retrieval \& Vector Search, Reactive \& Async Streams, Virtual Threads}
 \resumeSubHeadingListEnd{}
 
 %-----------Leadership-----------------
+\vspace{-5pt}
 \section{Leadership}
 \resumeSubHeadingListStart{}
 
