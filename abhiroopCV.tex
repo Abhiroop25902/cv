@@ -5,11 +5,6 @@
 % License : MIT
 %------------------------
 
-
-% -----------------------------------------------------------------------------------------------------
-% https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome
-% -----------------------------------------------------------------------------------------------------
-
 \documentclass[a4paper,11pt]{article}
 
 \usepackage{latexsym}
@@ -19,7 +14,7 @@
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{verbatim}
 \usepackage{enumitem}
-\usepackage[pdftex]{hyperref}
+\usepackage[pdftex,hidelinks]{hyperref}
 \usepackage{fancyhdr}
 \usepackage{tfrupee}
 
@@ -139,7 +134,7 @@
 \resumeSubheading{Application Software Engineer 2}{Jun 2026 {-} Present}
 {\href{https://www.oracle.com/in/index.html}{Oracle India Private Limited}}{Hyderabad}
 \resumeItemListStart{}
-\resumeItem{}{Led development of NetSuite's Production Control Board using Java (JAX-RS, Guice) and UIF, delivering the Hyderabad Manufacturing team's first feature through the core product code path.}
+\resumeItem{}{Led the development of Production Control Board using Java (JAX-RS, Guice) and UIF, delivering the Hyderabad Manufacturing team's first feature through the core product code path.}
 \resumeItem{}{Took Production Control Board from proof of concept to its production release, making work order monitoring, component shortage visibility, and production KPIs available to 7,000+ manufacturing businesses.}
 \resumeItem{}{Guided three junior developers in developing Production Control Board, with Brno Engineering Team reviewing the code for production readiness; authored an internal development guide available across NetSuite.}
 \resumeItemListEnd{}
@@ -147,10 +142,10 @@
 \resumeSubheading{Software Developer}{July 2023 {-} Jun 2026}
 {\href{https://www.oracle.com/in/index.html}{Oracle India Private Limited}}{Hyderabad}
 \resumeItemListStart{}
-\resumeItem{}{Modernized legacy nonprofit bundles to SuiteApps, replacing legacy data access patterns with SuiteQL and modular APIs, reducing data-fetch latency by 20\% for large datasets. The resulting SuiteApp suite serves 1,400+ nonprofit organizations.}
-\resumeItem{}{Drove Grant Management feature development using UIF, TypeScript, SuiteScript, and SuiteAnalytics, implementing preference-page functionality, UI automation tests, and promise-based async pagination that eliminated large-dataset page-hang, reducing load time for 10k+ records from over one minute to approximately two seconds.}
-\resumeItem{}{Contributed to the Benchmark 360 v2.0.0 release by implementing a configurable preference page for KPI drag-and-drop reordering and visibility toggle, preserving compatibility with existing v1 configurations and extending the KPI set from 5 to 10. Raised CI automation pass rate from 68.5\% to 91.22\% by automating test data setup.}
-\resumeItem{}{Conducted technical discovery for cross-account NetSuite communication, evaluating RESTlet, SuiteTalk, and Remote DataCenter Communication approaches alongside OAuth-based authorization, analyzing high fan-in scalability risks. Findings documented and adopted by the delivering team.}
+\resumeItem{}{Contributed to migrating four Non-Profit bundles to SuiteApps, upgrading SuiteScript 1.0 to 2.x and replacing N/search data fetching with SuiteQL through N/query, reducing large-dataset fetch latency by 20\%. The suite serves 1,400+ nonprofit organizations.}
+\resumeItem{}{Developed preferences and related-record views for the Grant Management SuiteApp using UIF, TypeScript, and SuiteScript; created SuiteAnalytics workbooks and Groovy UI tests. Implemented promise-based pagination, reducing load time for 10k+ records from over one minute to approximately two seconds.}
+\resumeItem{}{Implemented KPI preferences for Benchmark 360 SuiteApp, enabling drag-and-drop ordering and visibility controls while preserving v1 configurations and supporting expansion from 5 to 10 KPIs. Implemented automated test data setup, raising the CI pass rate from 68.5\% to 91.22\%.}
+\resumeItem{}{Conducted feasibility analysis for accessing NetSuite 360 support cases within customer accounts through a SuiteApp, assessing cross-account communication, OAuth authorization, and high fan-in scalability risks; findings informed feature development.}
 \resumeItem{}{Ranked Top 30 worldwide and Top 3 in India in Oracle NetSuite's Global AI Hackathon for developing an LLM-powered analytics assistant.}
 \resumeItemListEnd{}
 
@@ -177,7 +172,7 @@
 \resumeItem{}{Developed a meal analysis application bridging nutrition and mental well-being, using React, TypeScript, and Tailwind v4 with Firebase Authentication and Cloud Storage for secure client-side image upload.}
 \resumeItem{}{Built a type-safe Express backend API that processes meal photo uploads via GCP Pub/Sub, using Firestore transactions for race-condition-free ingestion.}
 \resumeItem{}{Designed a parallel LangGraph DAG on Cloud Run with adversarial Overestimator and Underestimator nodes feeding a synthesis Overseer judge (Gemini 2.5 Flash via Vertex AI).}
-\resumeItem{}{Extracted macronutrients alongside structured mental health impact metrics: sugar crash risk, focus impact, inflammation level, sleep impact, mood.}
+\resumeItem{}{Implemented structured meal analysis producing macronutrient estimates and model-generated well-being insights covering sugar crash risk, focus, inflammation, sleep, and mood.}
 \resumeItemListEnd{}
 
 \projectSubheading{\href{https://sentinel.abhiroop.dev/}{Sentinel: Real-Time Monitoring Dashboard}}{Mar 2026}
